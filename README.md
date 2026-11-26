@@ -27,12 +27,12 @@ pip install plotly numpy pandas matplotlib
 2. Clone or Download the Repository
 You can download the files directly from GitHub as a ZIP, or clone the repository using Git:
 
-git clone https://github.com/[shubh-stardust]/[Live-Astroid-Tracker].git
+git clone https://github.com/shubh-stardust/Live-Astroid-Tracker.git
 cd [Live-Astroid-Tracker]
 3. Run the Script
 Execute the Python file from your terminal or VS Code:
 
-python [Live Astroide Tracking].py
+python Live Astroide Tracking.py
 When prompted, enter the target name you want to highlight (or use the default option).
 4. View the Output
 Once the script finishes running:
